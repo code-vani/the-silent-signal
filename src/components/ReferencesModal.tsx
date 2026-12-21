@@ -22,8 +22,8 @@ export const ReferencesModal: React.FC<ReferencesModalProps> = ({ isOpen, onClos
     },
     {
       title: 'DailyMed (NIH/NLM) - Avastin (Bevacizumab) Prescribing Information',
-      desc: 'Official official FDA-approved product label, clinical pharmacology, pharmacokinetics, and safety warnings.',
-      url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a6744c-3571-4475-b6ff-183e8b0a94b8'
+      desc: 'Official FDA-approved product label, including clinical pharmacology and safety warnings.',
+      url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=939b5d1f-9fb2-4499-80ef-0607aa6b114e'
     }
   ];
 
@@ -73,7 +73,7 @@ export const ReferencesModal: React.FC<ReferencesModalProps> = ({ isOpen, onClos
         </div>
 
         <div className="pt-4 border-t border-[#81919C]/20 flex items-center justify-between">
-          <span className="text-xs font-mono text-[#81919C]">Studio 5b Scientific Audit Verified</span>
+          <span className="text-xs font-mono text-[#81919C]">Authoritative scientific reference resources.</span>
           <button
             onClick={onClose}
             className="px-6 py-2.5 rounded-xl text-xs font-semibold text-[#05090D] bg-[#47E5D1] hover:bg-[#38bdae] transition-colors cursor-pointer"
