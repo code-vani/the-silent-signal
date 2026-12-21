@@ -12,23 +12,18 @@ export const ReferencesModal: React.FC<ReferencesModalProps> = ({ isOpen, onClos
   const references = [
     {
       title: 'National Cancer Institute (NCI) - Angiogenesis Inhibitors',
-      desc: 'Comprehensive overview of angiogenesis, how tumours recruit blood vessels, and the mechanism of targeted anti-angiogenic therapy.',
+      desc: 'Comprehensive fact sheet on angiogenesis, vascular recruitment in tumours, and targeted anti-angiogenic therapy.',
       url: 'https://www.cancer.gov/about-cancer/treatment/types/targeted-therapy/angiogenesis-inhibitors-fact-sheet'
     },
     {
-      title: 'US Food and Drug Administration (FDA) - Bevacizumab Prescribing Information',
-      desc: 'Official FDA prescribing information, clinical pharmacology, approved indications, pharmacokinetics, and safety warnings.',
-      url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/125085s331lbl.pdf'
+      title: 'National Cancer Institute (NCI) - Bevacizumab Drug Information',
+      desc: 'Official NCI summary of Bevacizumab, approved indications, clinical usage, and mechanism of action.',
+      url: 'https://www.cancer.gov/about-cancer/treatment/drugs/bevacizumab'
     },
     {
-      title: 'Nature Reviews Drug Discovery - Anti-angiogenic therapy revisited',
-      desc: 'Scientific review detailing the structural biology of humanized IgG1 monoclonal antibodies, VEGF-A isoforms, and receptor binding dynamics.',
-      url: 'https://www.nature.com/nrd/'
-    },
-    {
-      title: 'World Health Organization (WHO) - Essential Medicines & Oncology Guidelines',
-      desc: 'International medical guidelines for oncology combination regimens and supportive patient monitoring during targeted therapy.',
-      url: 'https://www.who.int/'
+      title: 'DailyMed (NIH/NLM) - Avastin (Bevacizumab) Prescribing Information',
+      desc: 'Official official FDA-approved product label, clinical pharmacology, pharmacokinetics, and safety warnings.',
+      url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a6744c-3571-4475-b6ff-183e8b0a94b8'
     }
   ];
 
