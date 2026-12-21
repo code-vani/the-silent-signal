@@ -54,10 +54,10 @@ export const TreatmentContext: React.FC<TreatmentContextProps> = ({ onOpenRefere
           </div>
           <h3 className="text-xl font-bold font-serif text-[#F3F0E8]">Targeted Regimens</h3>
           <p className="text-sm text-[#81919C] leading-relaxed font-sans">
-            It is used in specific treatment regimens for several cancers, including certain colorectal, lung, kidney, ovarian, and cervical cancers, frequently combined with conventional chemotherapy.
+            Bevacizumab is used in specific treatment regimens for certain cancers. Approved indications vary by product, country, cancer subtype and combination regimen. Examples include certain colorectal, non-small cell lung, kidney, ovarian, cervical cancers, and glioblastoma, frequently used in combination with conventional chemotherapy.
           </p>
           <div className="pt-2 text-xs font-mono text-[#FF705F]">
-            • Used alongside chemotherapy
+            • Varies by country, subtype &amp; regimen
           </div>
         </div>
 
@@ -82,7 +82,7 @@ export const TreatmentContext: React.FC<TreatmentContextProps> = ({ onOpenRefere
           <div className="text-xs font-mono uppercase tracking-widest text-[#47E5D1]">Milestone in Pharmacology</div>
           <h3 className="text-2xl font-bold font-serif text-[#F3F0E8]">Landmark Approval in 2004</h3>
           <p className="text-sm text-[#81919C] max-w-2xl font-sans">
-            Produced using recombinant DNA technology in mammalian cell systems, Bevacizumab received its first US approval in 2004, pioneering targeted anti-angiogenic oncology therapy.
+            Produced using recombinant DNA technology in mammalian cell systems, its initial US approval in 2004 marked an important milestone in the development of anti-angiogenic cancer treatment.
           </p>
         </div>
         <button
