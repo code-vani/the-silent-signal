@@ -162,8 +162,8 @@ export const MoleculeLab: React.FC = () => {
       desc: 'Bevacizumab securely binds circulating VEGF-A, forming a stable immune complex that prevents VEGF-A from engaging cell surface receptors.',
       specs: [
         { label: 'Binding Affinity', value: 'High specificity for VEGF-A' },
-        { label: 'Neutralization', value: '100% blockade of active sites' },
-        { label: 'Result', value: 'Suppressed angiogenic signalling' },
+        { label: 'Neutralization', value: 'Prevents VEGF-A from engaging its receptors' },
+        { label: 'Result', value: 'Reduced VEGF-driven angiogenic signalling' },
         { label: 'Action Mode', value: 'Targeted Interception' }
       ]
     }
@@ -265,7 +265,7 @@ export const MoleculeLab: React.FC = () => {
           <div className="p-4 rounded-2xl bg-[#47E5D1]/10 border border-[#47E5D1]/30 flex items-center gap-3">
             <Info className="w-5 h-5 text-[#47E5D1] shrink-0" />
             <p className="text-xs text-[#F3F0E8]/80 font-mono">
-              Scientific Model: Schematic representation illustrating structural domains and binding interfaces.
+              Conceptual molecular illustration. Shapes, dimensions and binding interfaces are simplified for educational purposes and do not represent experimentally determined atomic coordinates.
             </p>
           </div>
         </div>
