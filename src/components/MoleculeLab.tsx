@@ -148,21 +148,21 @@ export const MoleculeLab: React.FC = () => {
     receptors: {
       title: 'VEGF Receptors',
       subtitle: 'Endothelial Cell-Surface Tyrosine Kinase Receptors',
-      desc: 'Transmembrane receptors embedded in the endothelial cell membrane. When activated by VEGF-A binding, they trigger intracellular signaling cascades.',
+      desc: 'Transmembrane receptors embedded in the endothelial cell membrane. VEGFR-2 is a major mediator of VEGF-A-driven endothelial responses, while VEGFR-1 has distinct regulatory and signalling roles.',
       specs: [
         { label: 'Receptor Type', value: 'Receptor Tyrosine Kinase' },
-        { label: 'Key Mediator', value: 'VEGFR-2 (Main Mitogenic Signal)' },
-        { label: 'Location', value: 'Vascular Endothelial Cell Surface' },
-        { label: 'Outcome', value: 'Endothelial survival & sprouting' }
+        { label: 'VEGFR-2 (KDR)', value: 'Major mediator of VEGF-A responses' },
+        { label: 'VEGFR-1 (Flt-1)', value: 'Distinct regulatory & signalling roles' },
+        { label: 'Location', value: 'Vascular Endothelial Cell Surface' }
       ]
     },
     complex: {
       title: 'Antibody-Target Complex',
-      subtitle: 'Neutralization via Stable Binding',
-      desc: 'Bevacizumab securely binds circulating VEGF-A, forming a stable immune complex that prevents VEGF-A from engaging cell surface receptors.',
+      subtitle: 'Interaction via VEGF-A Binding',
+      desc: 'Bevacizumab binds circulating VEGF-A, forming an antibody–VEGF-A complex that prevents VEGF-A from engaging cell surface receptors and reduces VEGF-driven angiogenic signalling.',
       specs: [
-        { label: 'Binding Affinity', value: 'High specificity for VEGF-A' },
-        { label: 'Neutralization', value: 'Prevents VEGF-A from engaging its receptors' },
+        { label: 'Target Recognition', value: 'High specificity for VEGF-A' },
+        { label: 'Mechanism', value: 'Prevents VEGF-A from engaging its receptors' },
         { label: 'Result', value: 'Reduced VEGF-driven angiogenic signalling' },
         { label: 'Action Mode', value: 'Targeted Interception' }
       ]
