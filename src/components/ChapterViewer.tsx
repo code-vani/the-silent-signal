@@ -60,7 +60,7 @@ export const ChapterViewer: React.FC<ChapterViewerProps> = ({
       subtitle: 'A tiny chemical letter travelling through the body.',
       content: [
         'Meet <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="vegf-a">VEGF-A</button> (Vascular Endothelial Growth Factor A). Think of VEGF-A as a tiny chemical letter carrying an instruction that new blood vessel growth may be needed.',
-        'This message is received by special letterboxes on endothelial cells called <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="vegfr-1">VEGFR-1 (Flt-1)</button> and <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="vegfr-2">VEGFR-2 (KDR)</button>.',
+        'This message is received by special letterboxes on endothelial cells called <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="vegfr-1">VEGFR-1 (Flt-1)</button> and <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="vegfr-2">VEGFR-2 (KDR)</button>. VEGFR-2 is a major driver of VEGF-A-related responses in endothelial cells, including cell growth, movement and new vessel formation. VEGFR-1 has distinct regulatory and signalling roles that help shape these responses.',
         'Imagine VEGF-A as a letter, and VEGF receptors as the letterboxes that receive it. When the message reaches the right receiver, the cell starts building. But what if we could catch that letter before it reaches the letterbox?'
       ],
       scientificNote: 'VEGF-A is the ligand (message); VEGFR-1 and VEGFR-2 are receptors (letterboxes) located on endothelial cells.',
@@ -99,8 +99,8 @@ export const ChapterViewer: React.FC<ChapterViewerProps> = ({
       title: 'Clinical Treatment & Administration',
       subtitle: 'How this molecular science translates into medical care.',
       content: [
-        'So where is Bevacizumab used? It is a medicine used as part of treatment regimens for certain types of cancer, including colorectal cancer, certain lung cancers, kidney cancer, ovarian cancer, and cervical cancer.',
-        'Depending on the specific cancer and treatment plan, it may be used in combination with chemotherapy or other cancer treatments.',
+        'So where is Bevacizumab used? It is a medicine used as part of treatment regimens for certain types of cancer, including colorectal cancer, certain non-small cell lung cancers, particularly non-squamous types, kidney cancer, ovarian cancer, cervical cancer, and glioblastoma.',
+        'Approved uses depend on the specific product, cancer subtype, country and treatment regimen. Depending on the specific cancer and treatment plan, it may be used in combination with chemotherapy or other cancer treatments.',
         'Bevacizumab is administered through an <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="intravenous infusion">intravenous infusion</button>, meaning the medicine is slowly delivered into a vein through a small tube under medical supervision.'
       ],
       scientificNote: 'Administered via IV infusion under medical supervision; frequently combined with conventional chemotherapy in approved regimens.',
