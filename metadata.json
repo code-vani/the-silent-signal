@@ -1,0 +1,6 @@
+{
+  "name": "The Silent Signal - Bevacizumab Science",
+  "description": "An immersive 3D interactive scientific storytelling website exploring Bevacizumab, VEGF-A, angiogenesis, and targeted molecular intervention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
