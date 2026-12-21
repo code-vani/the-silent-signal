@@ -103,7 +103,7 @@ export const ChapterViewer: React.FC<ChapterViewerProps> = ({
         'Approved uses depend on the specific product, cancer subtype, country and treatment regimen. Depending on the specific cancer and treatment plan, it may be used in combination with chemotherapy or other cancer treatments.',
         'Bevacizumab is administered through an <button class="text-[#47E5D1] underline underline-offset-4 font-semibold cursor-pointer hover:text-[#38bdae]" data-term="intravenous infusion">intravenous infusion</button>, meaning the medicine is slowly delivered into a vein through a small tube under medical supervision.'
       ],
-      scientificNote: 'Administered via IV infusion under medical supervision; frequently combined with conventional chemotherapy in approved regimens.',
+      scientificNote: 'Administered via IV infusion under medical supervision; may be combined with chemotherapy or other cancer treatments, depending on the approved regimen.',
       sceneComponent: <Chapter6Scene />
     },
     {
@@ -216,7 +216,7 @@ export const ChapterViewer: React.FC<ChapterViewerProps> = ({
             <div className="p-6 rounded-2xl bg-[#81919C]/10 border border-[#81919C]/30 flex items-center justify-between">
               <div>
                 <h4 className="text-sm font-bold text-[#F3F0E8]">Authoritative Scientific References</h4>
-                <p className="text-xs text-[#81919C] mt-0.5">National Cancer Institute, FDA Prescribing Information &amp; NCCN guidelines.</p>
+                <p className="text-xs text-[#81919C] mt-0.5">National Cancer Institute and FDA-approved prescribing information.</p>
               </div>
               <button
                 onClick={onOpenReferences}
