@@ -76,7 +76,7 @@ export const ChapterViewer: React.FC<ChapterViewerProps> = ({
         'An antibody is a protein that can recognise a particular target. Monoclonal means all the antibody molecules are designed to recognise the same target. Humanized means its backbone was engineered using human antibody features along with selected mouse-derived binding regions.',
         'Think of Bevacizumab as a tiny Y-shaped catcher’s mitt with two heavy chains, two light chains, and antigen-binding regions custom-tailored to catch VEGF-A.'
       ],
-      scientificNote: 'Conceptual 3D molecular schematic — not an experimentally determined atomic structure. Bevacizumab binds circulating VEGF-A.',
+      scientificNote: 'Conceptual molecular illustration. Shapes, dimensions and binding interfaces are simplified for educational purposes and do not represent experimentally determined atomic coordinates. Bevacizumab binds circulating VEGF-A.',
       sceneComponent: <Chapter4Scene />
     },
     {
@@ -113,10 +113,10 @@ export const ChapterViewer: React.FC<ChapterViewerProps> = ({
       subtitle: 'Biotechnology, historical milestones, and safety monitoring.',
       content: [
         'Bevacizumab is produced using biotechnology. Scientists use specially engineered living mammalian cells (such as Chinese hamster ovary cells) as tiny biological factories to produce the antibody protein.',
-        'Approved by the FDA in 2004, it pioneered targeted anti-angiogenic therapy. Because normal healthy tissues also rely on baseline signals, doctors carefully monitor patients for important risks like high blood pressure, bleeding, wound healing issues, and perforation.',
+        'Its initial US approval in 2004 marked an important milestone in the development of anti-angiogenic cancer treatment. Because normal healthy tissues also rely on baseline signals, doctors carefully monitor patients for important risks like high blood pressure, bleeding, wound healing issues, and perforation.',
         'And that is the silent signal: a message that helps guide blood vessel growth, and an antibody designed to intercept that message.'
       ],
-      scientificNote: 'Produced via recombinant mammalian cell culture; approved in 2004; requires clinical monitoring for hypertension and healing risks.',
+      scientificNote: 'Conceptual molecular illustration. Produced via recombinant mammalian cell culture; 2004 approval milestone; requires clinical monitoring for hypertension and healing risks.',
       sceneComponent: <Chapter7Scene />,
       hasReferencesFooter: true
     }
